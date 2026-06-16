@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+outputs/
+out_*/
+*.pt
+*.pth
+*.nii
+*.nii.gz
+*.npz
+!configs/*.json

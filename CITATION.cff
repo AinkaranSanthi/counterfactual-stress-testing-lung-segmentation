@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Counterfactual Stress Testing for Fixing Lung Cancer Segmentation Models"
+message: "Please cite the MICCAI paper if you use this code. Proceedings details can be updated when available."
+type: software
+authors:
+  - family-names: Santhirasekaram
+    given-names: Ainkaran
+year: 2026
+license: MIT

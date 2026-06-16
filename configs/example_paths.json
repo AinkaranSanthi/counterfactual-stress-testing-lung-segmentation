@@ -1,0 +1,15 @@
+{
+  "scan_roots": [
+    "/data/lung_ct/scans_1",
+    "/data/lung_ct/scans_2"
+  ],
+  "seg_roots": [
+    "/data/lung_ct/segmentations"
+  ],
+  "out_root": "outputs/miccai_cf",
+  "n_train": 100,
+  "n_val": 20,
+  "n_test": 23,
+  "crop_size": 96,
+  "hu_clip": [-1000.0, 400.0]
+}
